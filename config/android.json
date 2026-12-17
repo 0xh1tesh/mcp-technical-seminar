@@ -1,0 +1,12 @@
+{
+  "mobile-mcp": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@mobilenext/mobile-mcp@1.0.22"
+    ],
+    "env": {
+      "ANDROID_HOME": "REPLACE_WITH_ABSOLUTE_SDK_PATH"
+    }
+  }
+}
